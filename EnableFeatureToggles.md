@@ -9,6 +9,7 @@ Some features in Rebar are incomplete and can only be accessed by enabling a par
 2. In the Preferences dialog, select the Preview Features tab.
 
 3. Check or uncheck the table rows corresponding to the features you want to enable.
-![Preview Features](img/preview features.PNG)
+
+[[img/preview features.PNG|alt=Preview Features]]
 
 Note that for many Rebar features to take effect, you must restart LabVIEW NXG.
