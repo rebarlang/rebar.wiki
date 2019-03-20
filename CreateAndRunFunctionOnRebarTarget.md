@@ -20,10 +20,10 @@ As of Rebar 0.1.1, Rebar supports executing functions on the Rebar Target (not o
 
 6. On the function diagram, drop an Integer Constant and an Output node and wire them together.
 
-[[img/simple-rebar-function.png]]
+[[img/simple-rebar-function.PNG]]
 
 7. Open Tool Launcher from the View menu. From the Tool Launcher, open the Output pane.
 
 8. Click the Run button on the function diagram. You should see a message saying "Output: " and the numeric value in the Integer Constant.
 
-[[img/output.png]]
+[[img/output.PNG]]
